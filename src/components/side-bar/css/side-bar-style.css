@@ -1,0 +1,19 @@
+.div-container-side-bar-component{
+    width: 250px;
+    height: 100vh;
+    background-color: #000083;
+    position: fixed;
+    top: 0;
+    left: 0;
+    
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+
+    h1{
+        color: #FFFFFF;
+        letter-spacing: 0.1rem;
+        font-size: 20px;
+        margin: 10px;
+    }
+}

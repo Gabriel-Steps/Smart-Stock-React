@@ -1,0 +1,28 @@
+.div-container-card-form-component{
+    width: 50%;
+    height: 100%;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    .div-container-buttons{
+        width: 100%;
+        height: 10%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: row;
+
+        .line{
+            height: 80%;
+            width: 2px;
+            border-radius: 15px;
+            border: 1px solid #0000001e;
+            background-color: #00000046;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+    }
+}

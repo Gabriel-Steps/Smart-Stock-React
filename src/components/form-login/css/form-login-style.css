@@ -1,0 +1,65 @@
+.div-container-form{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    margin-top: 30px;
+
+    h1{
+        font-weight: 500;
+        font-style: normal;
+        letter-spacing: 0.1rem;
+        margin-bottom: 40px;
+    }
+
+    .div-component-input-form{
+        width: 100%;
+        display: flex;
+        align-items: start;
+        justify-content: start;
+        flex-direction: column;
+        gap: 10px;
+        margin: 10px;
+        
+        label{
+            font-size: 20px;
+            font-weight: normal;
+            letter-spacing: 0.1rem;
+            color: #383838;
+        }
+
+        .input{
+            width: 70%;
+            border: 1px solid #00000018;
+            border-radius: 5px;
+            padding: 10px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        small{
+            color: #07070762;
+        }
+    }
+
+    hr{
+        width: 80%;
+        height: 1px;
+        border: 1px solid #0000000e;
+        margin: 10px;
+        border-radius: 5px;
+        box-shadow: 1px 1px 5px #00000013;
+    }
+
+    .button{
+        width: 70%;
+        padding: 10px;
+        margin: 10px;
+        letter-spacing: 0.1rem;
+    }
+}
+
+.invisible{
+    display: none;
+}
